@@ -1,0 +1,15 @@
+L'application Othello réalisée en XAML/C# est à rendre pour la 2ème semaine de janvier (17 janvier)
+
+Livrables:
+- petite présentation de 5 à 10' par le groupe 
+- Fiche de présentation succincte (1 Page A4)
+- Solution zippée ou lien sur le dépôt
+
+
+Intégrez à votre solution l'interface Iplayable.DLL   (ne pas la recompiler!)
+
+
+
+Pour que l'appli de tournoi trouve votre IA, il faut respecter la convention de nommage suivante:
+votre classe IA qui doit référencer et implémenter IPlayable, doit contenir "Board" dans son nom. 
+E.g OthelloBoard, TheBoard, MyBoard, ...
