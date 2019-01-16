@@ -1,0 +1,10 @@
+- [ ] chrono
+  - [ ] déplacé le temps dans logicalBoard
+  - [ ] sauvegarder / charger le temps
+- [ ] déplacé le logical board dans un autre projet pour faire la dll
+- [ ] corriger le chargement des joueurs (le score est faux)
+- [ ] contrôler binding
+- [ ] commenter le code
+- [ ] faire le rapport
+- [ ] préparer la présentation
+- [ ] refaire design (optionnel)
