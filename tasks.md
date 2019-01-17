@@ -7,4 +7,4 @@
 - [ ] commenter le code
 - [ ] faire le rapport
 - [ ] préparer la présentation
-- [ ] refaire design (optionnel)
+- [x] refaire design (optionnel)
