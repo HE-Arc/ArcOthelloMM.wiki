@@ -42,7 +42,7 @@ Cela permet aussi de redistribuer les pions entre les joueurs et donc de redéfi
 ### Archivage des coups
 Chaque état de la grille est stocké dans une liste avec le joueur ayant joué le dernier coup.
 Cela permet de récupérer la liste des pions de chaque joueur sans devoir rejouer les coups.
-Cela augmente considérément la taille de la sauvegarde qui reste tout de même assez légère et le traitement en est grandement simplifié.
+Cela augmente considérablement la taille de la sauvegarde qui reste tout de même assez légère et le traitement en est grandement simplifié.
 
 ### Deux projets
 Dans notre solution, nous avons mis en place deux projets.
