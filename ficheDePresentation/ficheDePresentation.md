@@ -1,5 +1,16 @@
-# Fiche de présentation
-Auteurs : Fabien Mottier - Raphaël Margueron
+---
+documentclass: "article"
+title: "Fiche de présentation - ArcOthelloMM"
+papersize: "a4"
+author: "Raphaël Margueron / Fabien Mottier"
+geometry: margin=2cm
+linestretch: 1.0
+output: pdf_document
+---
+<!--
+Compilation pandoc (sudo apt install pandoc -y)
+for i in *.md; do; pandoc $i -o $i.pdf; done;
+-->
 
 ## Partie graphique
 La partie graphique a été conçue de manière très générique, cela nous permet de changer la taille de la grille tout en conservant la même logique.
