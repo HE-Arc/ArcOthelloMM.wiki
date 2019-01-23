@@ -1,10 +1,10 @@
 - [x] chrono
   - [x] déplacé le temps dans logicalBoard
   - [x] sauvegarder / charger le temps
-- [ ] déplacé le logical board dans un autre projet pour faire la dll
+- [x] déplacé le logical board dans un autre projet pour faire la dll
 - [x] corriger le chargement des joueurs (le score est faux)
 - [x] contrôler binding
-- [ ] commenter le code
-- [ ] faire le rapport
-- [ ] préparer la présentation
+- [x] commenter le code
+- [x] faire le rapport
+- [x] préparer la présentation
 - [x] refaire design (optionnel)

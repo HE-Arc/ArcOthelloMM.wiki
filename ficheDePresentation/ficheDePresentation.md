@@ -12,6 +12,8 @@ Compilation pandoc (sudo apt install pandoc -y)
 for i in *.md; do; pandoc $i -o $i.pdf; done;
 -->
 
+[[**version pdf**]](ficheDePresentationV1.pdf)
+
 ## Partie graphique
 La partie graphique a été conçue de manière très générique, cela nous permet de changer la taille de la grille tout en conservant la même logique.
 Également pour le thème graphique il est possible de changer les couleurs très facilement.
